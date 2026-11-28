@@ -121,6 +121,20 @@
         "type": "minecraft:dynamic/run_command",
         "template": "trigger shop_villager set $(confirm)"
       }
+    },{
+      "label": {
+        "atlas": "minecraft:items",
+        "sprite": "minecraft:item/wither_spawn_egg",
+        "extra": [
+          " WitherSkel"
+        ]
+      },
+      "tooltip": "4 Netherite",
+      "width": 65,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "trigger shop_WitherSkeleton set $(confirm)"
+      }
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "26.11.28 Patch Notes",
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:structure_block",
+        "components": {
+          "minecraft:enchantment_glint_override": false,
+          "item_model": "minecraft:wither_skeleton_spawn_egg"
+        },
+        "count": 1
+      },
+      "show_decorations": true,
+      "show_tooltip": false
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "Greetings!\nI've gotten some questions on \"HEY! BUTTHEAD! ADD THIS TO THE SERVER!\" to which I (casually) reply: \"You got that champ.\" But I've realized that you don't really know HOW to work with the datapack that I've made... SO THAT CHANGES TODAY!\n\nI've made this AWSOME TUTORIAL for you to watch so that YOU *yes even you CAN ADD THINGS! The tutorial goes over one of the more complex things that I made: the MONSTER SPAWNERS! It also teaches you about how to add SHOP ITEMS, and some VERY BASIC things about Datapacking.\n\nHappy making!\n-Toadec"
+    }
+  ],
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "label": "Close",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/main"
+      }
+    },
+    {
+      "label": "Past Update >>>",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/26.10.18"
+      }
+    }
+  ]
+}
