@@ -15,6 +15,15 @@
   },
   "actions": [
     {
+      "label": "26.11.28",
+      "tooltip": "A Tutorial for YOU (Wither Skeleton Spawner)",
+      "width": 50,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/26.11.28"
+      }
+    },
+    {
       "label": "26.10.18",
       "tooltip": "Cosmetic Upgrade",
       "width": 50,

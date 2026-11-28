@@ -35,6 +35,7 @@ scoreboard players enable @a shop_zombie
 scoreboard players enable @a shop_skeleton
 scoreboard players enable @a shop_creeper
 scoreboard players enable @a shop_villager
+scoreboard players enable @a shop_WitherSkeleton
 #
 
 #ender pearl
@@ -67,7 +68,7 @@ execute at @e[tag=spawner.creeper] if block ~ ~ ~ air run summon minecraft:inter
 execute at @e[tag=spawner.cow] if block ~ ~ ~ air run summon minecraft:interaction ~ ~ ~ {Tags:[spawner.remove.cow],height:1.1,width:1.1,CustomName:[{text:"[",color:red},{keybind:"key.use",color:"red"},{text:"] REMOVE",color:"red"}]}
 execute at @e[tag=spawner.sheep] if block ~ ~ ~ air run summon minecraft:interaction ~ ~ ~ {Tags:[spawner.remove.sheep],height:1.1,width:1.1,CustomName:[{text:"[",color:red},{keybind:"key.use",color:"red"},{text:"] REMOVE",color:"red"}]}
 execute at @e[tag=spawner.pig] if block ~ ~ ~ air run summon minecraft:interaction ~ ~ ~ {Tags:[spawner.remove.pig],height:1.1,width:1.1,CustomName:[{text:"[",color:red},{keybind:"key.use",color:"red"},{text:"] REMOVE",color:"red"}]}
-
+execute at @e[tag=spawner.wither_skeleton] if block ~ ~ ~ air run summon minecraft:interaction ~ ~ ~ {Tags:[spawner.remove.wither_skeleton],height:1.1,width:1.1,CustomName:[{text:"[",color:red},{keybind:"key.use",color:red},{text:"] REMOVE",color:"red"}]}
 
 
 
@@ -78,6 +79,7 @@ execute at @e[tag=spawner.creeper] if block ~ ~ ~ air run playsound block.spawne
 execute at @e[tag=spawner.cow] if block ~ ~ ~ air run playsound block.spawner.place master @a ~ ~ ~
 execute at @e[tag=spawner.sheep] if block ~ ~ ~ air run playsound block.spawner.place master @a ~ ~ ~
 execute at @e[tag=spawner.pig] if block ~ ~ ~ air run playsound block.spawner.place master @a ~ ~ ~
+execute at @e[tag=spawner.wither_skeleton] if block ~ ~ ~ air run playsound block.spawner.place master @a ~ ~ ~
 
 
 execute at @e[tag=spawner.villager] if block ~ ~ ~ air run setblock ~ ~ ~ minecraft:spawner{Delay:110s,MaxNearbyEntities:6s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnData:{entity:{id:"minecraft:villager"}},SpawnPotentials:[],SpawnRange:4s}
@@ -87,7 +89,7 @@ execute at @e[tag=spawner.creeper] if block ~ ~ ~ air run setblock ~ ~ ~ minecra
 execute at @e[tag=spawner.cow] if block ~ ~ ~ air run setblock ~ ~ ~ minecraft:spawner{Delay:110s,MaxNearbyEntities:6s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnData:{entity:{id:"minecraft:cow"}},SpawnPotentials:[],SpawnRange:4s}
 execute at @e[tag=spawner.sheep] if block ~ ~ ~ air run setblock ~ ~ ~ minecraft:spawner{Delay:110s,MaxNearbyEntities:6s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnData:{entity:{id:"minecraft:sheep"}},SpawnPotentials:[],SpawnRange:4s}
 execute at @e[tag=spawner.pig] if block ~ ~ ~ air run setblock ~ ~ ~ minecraft:spawner{Delay:110s,MaxNearbyEntities:6s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnData:{entity:{id:"minecraft:pig"}},SpawnPotentials:[],SpawnRange:4s}
-
+execute at @e[tag=spawner.wither_skeleton] if block ~ ~ ~ air run setblock ~ ~ ~ minecraft:spawner{Delay:110s,MaxNearbyEntities:6s,MaxSpawnDelay:800s,MinSpawnDelay:200s,RequiredPlayerRange:16s,SpawnCount:4s,SpawnData:{entity:{id:"minecraft:wither_skeleton"}},SpawnPotentials:[],SpawnRange:4s}
 
 
 execute as @e[tag=spawner.remove.villager] at @s if entity @n[tag=spawner.villager] on target run function v-smp:shop/spawner/remove {id:villager,rarity:"epic",name:"Villager"}
@@ -97,6 +99,8 @@ execute as @e[tag=spawner.remove.creeper] at @s if entity @n[tag=spawner.creeper
 execute as @e[tag=spawner.remove.cow] at @s if entity @n[tag=spawner.cow] on target run function v-smp:shop/spawner/remove {id:cow,rarity:"rare",name:"Cow"}
 execute as @e[tag=spawner.remove.sheep] at @s if entity @n[tag=spawner.sheep] on target run function v-smp:shop/spawner/remove {id:sheep,rarity:"common",name:"Sheep"}
 execute as @e[tag=spawner.remove.pig] at @s if entity @n[tag=spawner.pig] on target run function v-smp:shop/spawner/remove {id:pig,rarity:"rare",name:"Pig"}
+execute as @e[tag=spawner.remove.wither_skeleton] at @s if entity @n[tag=spawner.wither_skeleton] on target run function v-smp:shop/spawner/remove {id:wither_skeleton,rarity:"rare",name:"Wither Skeleton"}
+
 
 #mudwing
 execute as @a[nbt={SelectedItem:{components:{"minecraft:custom_name":"❤ Mudwing ❤"}}}] run item modify entity @s weapon {function:"minecraft:set_components",components:{item_model:"netherite_sword",custom_name:{text:"Netherite Sword",italic:false}}}
@@ -106,7 +110,7 @@ execute as @a[nbt={SelectedItem:{components:{"minecraft:custom_name":"❤ Mudwin
 execute as @e[type=item,nbt={Item:{components:{"minecraft:enchantments":{"v-smp:unbreakable":1}}}}] run data modify entity @s Invulnerable set value true
 execute as @e[type=item,nbt={Item:{components:{"minecraft:enchantments":{"v-smp:unbreakable":1}}}}] run data modify entity @s Age set value 0
 
-
+#shop logic
 execute as @a[scores={shop_pearl=1},nbt={Inventory:[{id:"minecraft:elytra"}]}] run function v-smp:shop/shop_pearl
 execute as @a[scores={shop_rocket=1},nbt={Inventory:[{id:"minecraft:elytra"}]}] run function v-smp:shop/shop_rocket
 execute as @a[scores={shop_unbreakable=1,diamonds=64..}] run function v-smp:shop/shop_unbreakable
@@ -120,6 +124,7 @@ execute as @a[scores={shop_skeleton=1,netherite=2..}] run function v-smp:shop/sp
 execute as @a[scores={shop_creeper=1,netherite=5..}] run function v-smp:shop/spawner/creeper
 execute as @a[scores={shop_villager=1,netherite=10..}] run function v-smp:shop/spawner/villager
 execute as @a[scores={shop_carrier=1,diamonds=1..}] run function v-smp:shop/shop_carrier
+execute as @a[scores={shop_WitherSkeleton=1,netherite=4..}] run function v-smp:shop/spawner/wither_skeleton
 
 execute as @a[scores={cos_orphan=1..,diamonds=20..}] run function v-smp:shop/cosmetics/shop_orphan
 execute as @a[scores={cos_santa=1..,iron=10..}] run function v-smp:shop/cosmetics/shop_santa
@@ -165,6 +170,7 @@ scoreboard players set @a shop_creeper 0
 scoreboard players set @a shop_villager 0
 scoreboard players set @a shop_carrier 0
 scoreboard players set @a strip_trims 0
+scoreboard players set @a shop_WitherSkeleton 0
 
 execute as @a if score @s cos_orphan matches 1.. run scoreboard players remove @s cos_orphan 1
 execute as @a if score @s cos_santa matches 1.. run scoreboard players remove @s cos_santa 1
