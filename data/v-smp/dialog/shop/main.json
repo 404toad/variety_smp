@@ -179,6 +179,21 @@
                 "type": "minecraft:dynamic/run_command",
                 "template": "trigger cos_key set $(confirm)"
             }
+        },
+        {
+            "label": {
+                "atlas": "minecraft:items",
+                "sprite": "minecraft:item/stick",
+                "extra": [
+                    " Knockback Stick"
+                ]
+            },
+            "width": 100,
+            "tooltip": "64 Diamonds",
+            "action": {
+                "type": "minecraft:dynamic/run_command",
+                "template": "trigger shop_stick set $(confirm)"
+            }
         }
     ]
 }

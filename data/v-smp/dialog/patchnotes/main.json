@@ -15,6 +15,15 @@
   },
   "actions": [
     {
+      "label": "26.12.3",
+      "tooltip": "Your Welcome, knockback stick",
+      "width": 50,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/26.12.3"
+      }
+    },
+    {
       "label": "26.11.28",
       "tooltip": "A Tutorial for YOU (Wither Skeleton Spawner)",
       "width": 50,

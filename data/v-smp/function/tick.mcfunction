@@ -20,6 +20,7 @@ scoreboard players enable @a shop_unbreakable
 scoreboard players enable @a shop_shovel
 scoreboard players enable @a shop_8ball
 scoreboard players enable @a shop_carrier
+scoreboard players enable @a shop_stick
 #cosmetics
 scoreboard players reset @a cos_orphan
 scoreboard players reset @a cos_santa
@@ -125,6 +126,7 @@ execute as @a[scores={shop_creeper=1,netherite=5..}] run function v-smp:shop/spa
 execute as @a[scores={shop_villager=1,netherite=10..}] run function v-smp:shop/spawner/villager
 execute as @a[scores={shop_carrier=1,diamonds=1..}] run function v-smp:shop/shop_carrier
 execute as @a[scores={shop_WitherSkeleton=1,netherite=4..}] run function v-smp:shop/spawner/wither_skeleton
+execute as @a[scores={shop_stick=1,diamonds=64..}] run function v-smp:shop/shop_stick
 
 execute as @a[scores={cos_orphan=1..,diamonds=20..}] run function v-smp:shop/cosmetics/shop_orphan
 execute as @a[scores={cos_santa=1..,iron=10..}] run function v-smp:shop/cosmetics/shop_santa
@@ -171,6 +173,7 @@ scoreboard players set @a shop_villager 0
 scoreboard players set @a shop_carrier 0
 scoreboard players set @a strip_trims 0
 scoreboard players set @a shop_WitherSkeleton 0
+scoreboard players set @a shop_stick 0
 
 execute as @a if score @s cos_orphan matches 1.. run scoreboard players remove @s cos_orphan 1
 execute as @a if score @s cos_santa matches 1.. run scoreboard players remove @s cos_santa 1
@@ -181,5 +184,5 @@ execute as @a if score @s cos_key matches 1.. run scoreboard players remove @s c
 
 recipe give @a *
 
-tellraw @a[scores={update=..1}] ["\n",{atlas:"minecraft:gui",sprite:"minecraft:icon/news"},{text:" New Server Update! ",color:green},{atlas:"minecraft:gui",sprite:"minecraft:icon/news"},"\n",{text:"Click here to view patch notes to see what changed!",color:gold,click_event:{action:show_dialog,dialog:"v-smp:patchnotes/26.10.18"},bold:true},"\n"]
+tellraw @a[scores={update=..1}] ["\n",{atlas:"minecraft:gui",sprite:"minecraft:icon/news"},{text:" New Server Update! ",color:green},{atlas:"minecraft:gui",sprite:"minecraft:icon/news"},"\n",{text:"Click here to view patch notes to see what changed!",color:gold,click_event:{action:show_dialog,dialog:"v-smp:patchnotes/26.12.3"},bold:true},"\n"]
 scoreboard players reset @s update
