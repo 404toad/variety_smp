@@ -52,6 +52,7 @@ scoreboard objectives add shop_villager trigger
 scoreboard objectives add shop_carrier trigger
 scoreboard objectives add shop_WitherSkeleton trigger
 scoreboard objectives add shop_stick trigger
+scoreboard objectives add shop_heart_totem trigger
 
 scoreboard objectives add cos_orphan trigger
 scoreboard objectives add cos_santa trigger

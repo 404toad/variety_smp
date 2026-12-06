@@ -15,6 +15,15 @@
   },
   "actions": [
     {
+      "label": "26.12.6",
+      "tooltip": "Health Totem",
+      "width": 50,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/26.12.6"
+      }
+    },
+    {
       "label": "26.12.3",
       "tooltip": "Your Welcome, knockback stick",
       "width": 50,

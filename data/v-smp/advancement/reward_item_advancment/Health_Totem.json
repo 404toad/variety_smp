@@ -1,0 +1,37 @@
+{
+    "parent": "v-smp:reward_item_advancment/dragon_egg",
+    "display": {
+        "icon": {
+            "id": "minecraft:structure_block",
+            "components": {
+                "minecraft:item_model": "variety:heart_totem"
+            }
+        },
+        "title": "Beyond the grave",
+        "description": "Equip the Heart Totem",
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true
+    },
+    "criteria": {
+        "trigger": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "components": {
+                            "minecraft:custom_data": {
+                                "health_totem": true
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "trigger"
+        ]
+    ]
+}
