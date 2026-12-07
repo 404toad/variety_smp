@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "26.12.6 Patch Notes",
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:structure_block",
+        "components": {
+          "minecraft:enchantment_glint_override": false,
+          "item_model": "variety:heart_totem"
+        },
+        "count": 1
+      },
+      "show_decorations": true,
+      "show_tooltip": false
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "Greetings!\n\nI know I said I was done, but I just had too much fun!\nI think I don't hate things as much if I just do a small update here and there.\n\nI've added a NEW item to the shop, THAT'S RIGHT.\n\nNow Presenting:\nTHE HEALTH TOTEM!\nDo YOU wish that you had more permanent hearts? While now you can have it for yourself! *BOOM*\n\nAs long as it's in your offhand you get +8 HEARTS. (Only when you hold it though)\n\nHappy *NOT* dying!\n-Toadec"
+    }
+  ],
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "label": "<<< Recent Update",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/26.12.7"
+      }
+    },
+    {
+      "label": "Close",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/main"
+      }
+    },
+    {
+      "label": "Past Update >>>",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/26.12.6"
+      }
+    }
+  ]
+}

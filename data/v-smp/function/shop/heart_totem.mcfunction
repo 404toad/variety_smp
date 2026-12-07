@@ -1,0 +1,5 @@
+clear @s diamond 16
+advancement grant @s only v-smp:shop_open
+give @p minecraft:poisonous_potato[!food,!consumable,attribute_modifiers=[{id:"max_health",amount:16,operation:add_value,type:"minecraft:max_health",slot:offhand,display:{type:override,value:{text:" +8 Hearts",color:green}}}],item_model="variety:heart_totem",item_name={text:"Health Totem",color:red,bold:true},lore=[[{keybind:"key.use",color:dark_gray},{text:" to equip",color:dark_gray}],{text:"Extra Health",color:dark_purple}],equippable={equip_on_interact:true,slot:offhand,equip_sound:"minecraft:item.armor.equip_iron"},custom_data={health_totem:true},max_stack_size=1]
+tellraw @s ["\n",{text:"Item Purchased! ",color:green,bold:true},{atlas:"minecraft:gui",sprite:"icon/checkmark"},"\n"]
+execute at @s run playsound minecraft:block.note_block.chime master @s ~ ~ ~
