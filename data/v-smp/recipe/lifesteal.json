@@ -1,0 +1,89 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "NSN",
+    "RCP",
+    "NHN"
+  ],
+  "key": {
+    "N": [
+      "minecraft:netherite_ingot"
+    ],
+    "S": [
+      "minecraft:silence_armor_trim_smithing_template"
+    ],
+    "P": [
+      "minecraft:prize_pottery_sherd"
+    ],
+    "R": [
+      "minecraft:rib_armor_trim_smithing_template"
+    ],
+    "H": [
+      "minecraft:host_armor_trim_smithing_template"
+    ],
+    "C": [
+      "minecraft:heavy_core"
+    ]
+  },
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "components": {
+      "minecraft:custom_name": {
+        "text": "Life Steal Sword",
+        "type": "text",
+        "color": "gold",
+        "bold": true,
+        "italic": true,
+        "underlined": true,
+        "strikethrough": false,
+        "obfuscated": false
+      },
+      "minecraft:enchantments": {
+        "minecraft:sharpness": 7,
+        "minecraft:looting": 25,
+        "minecraft:fire_aspect": 2,
+        "minecraft:sweeping_edge": 5,
+        "v-smp:lifesteal2": 1
+      },
+      "minecraft:lore": [
+        {
+          "text": "Lifesteal Sword",
+          "color": "gold",
+          "italic": true
+        },
+        {
+          "text": "-----------",
+          "color": "dark_gray",
+          "italic": false,
+          "underlined": false,
+          "obfuscated": true
+        }
+      ],
+      "minecraft:unbreakable": {},
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:max_health",
+          "id": "variety_smp:lifsteal_hearts",
+          "amount": 4,
+          "operation": "add_value"
+        },
+        {
+          "type": "minecraft:attack_damage",
+          "id": "minecraft:base_attack_damage",
+          "amount": 6,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "minecraft:base_attack_speed",
+          "amount": -1,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ]
+    },
+    "count": 1
+  }
+}

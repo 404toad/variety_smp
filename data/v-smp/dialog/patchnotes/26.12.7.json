@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "26.12.7 Patch Notes",
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:structure_block",
+        "components": {
+          "minecraft:enchantment_glint_override": true,
+          "item_model": "minecraft:diamond_sword"
+        },
+        "count": 1
+      },
+      "show_decorations": true,
+      "show_tooltip": false
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "Hey guys,\n\nI have spent all afternoon coding this very cool and fun item. Idk when James will put it in but just know it may change the course of the server.\n\n-Happy SLUMBERING\n-Droidamus\n"
+    }
+  ],
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "label": "Close",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/main"
+      }
+    },
+    {
+      "label": "Past Update >>>",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/26.12.6"
+      }
+    }
+  ]
+}
