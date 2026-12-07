@@ -36,7 +36,8 @@
       "action": {
         "type": "minecraft:show_dialog",
         "dialog": "v-smp:patchnotes/26.12.3"
-      },
+      }
+    },
     {
       "label": "Close",
       "width": 125,
@@ -44,7 +45,6 @@
         "type": "minecraft:show_dialog",
         "dialog": "v-smp:patchnotes/main"
       }
-    }
     }
   ]
 }
