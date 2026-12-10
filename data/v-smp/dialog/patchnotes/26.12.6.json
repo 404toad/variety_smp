@@ -31,19 +31,19 @@
       }
     },
     {
+      "label": "Past Update >>>",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/26.12.3"
+      }
+    },
+    {
       "label": "Close",
       "width": 125,
       "action": {
         "type": "minecraft:show_dialog",
         "dialog": "v-smp:patchnotes/main"
-      }
-    },
-    {
-      "label": "Past Update >>>",
-      "width": 125,
-      "action": {
-        "type": "minecraft:show_dialog",
-        "dialog": "v-smp:patchnotes/26.12.6"
       }
     }
   ]

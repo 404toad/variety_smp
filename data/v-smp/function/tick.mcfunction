@@ -1,3 +1,6 @@
+# If already crafted, immediately delete any extra Life Steal Swords from inventories
+execute if data storage v-smp:global {lifesteal_crafted:1b} run clear @a minecraft:diamond_sword[minecraft:custom_data~{lifesteal:true}]
+
 effect give KANGAROO7145 night_vision infinite 255 true
 
 execute as @a store result score @s diamonds run clear @s diamond 0
