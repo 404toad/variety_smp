@@ -1,0 +1,13 @@
+{
+"criteria": {
+"crafted_sword": {
+"trigger": "minecraft:recipe_crafted",
+"conditions": {
+"recipe_id": "v-smp:lifesteal"
+}
+}
+},
+"rewards": {
+"function": "v-smp:lock_lifesteal"
+}
+}
