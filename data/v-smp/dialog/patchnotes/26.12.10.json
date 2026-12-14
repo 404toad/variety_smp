@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "26.12.10 Patch Notes",
+  "body": [
+    {
+      "type": "minecraft:item",
+      "item": {
+        "id": "minecraft:structure_block",
+        "components": {
+          "minecraft:enchantment_glint_override": true,
+          "item_model": "minecraft:diamond_sword"
+        },
+        "count": 1
+      },
+      "show_decorations": true,
+      "show_tooltip": false
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "I have received some backlash for the new item I have created.\nI completely understand. I have now changed the recipe so that it is easier to craft. \n\nIDK if we will make this like a reward item where the first one to craft it gets it.\nWe would have to say that the first person to craft it says it in the discord and then net update we would block the recipe.\nI have still spent a bunch of time coding this.\n\nAlso I wish you all the best of luck on yall's exams!\n\nHAPPY END OF THE FIRST SEMESTER\n-Droidamus(Andrew)"
+    }
+  ],
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "label": "Close",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/main"
+      }
+    },
+    {
+      "label": "Past Update >>>",
+      "width": 125,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "v-smp:patchnotes/26.12.7"
+      }
+    }
+  ]
+}

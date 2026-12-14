@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
   "pattern": [
-    "NSN",
+    "NTN",
     "RCP",
     "NHN"
   ],
@@ -10,11 +10,11 @@
     "N": [
       "minecraft:netherite_ingot"
     ],
-    "S": [
-      "minecraft:silence_armor_trim_smithing_template"
+    "T": [
+      "minecraft:trident"
     ],
     "P": [
-      "minecraft:prize_pottery_sherd"
+      "minecraft:music_disc_pigstep"
     ],
     "R": [
       "minecraft:rib_armor_trim_smithing_template"
